@@ -1,239 +1,497 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fokir</title>
-    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Alegreya:ital,wght@0,400..900;1,400..900&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="css/all.min.css">
-    <link rel="stylesheet" href="css/fokir.css">
-</head>
-<body>
-    <header id="home">
-        <div class="over"></div>
-        <div id="navbar">
-            <a href="index.html">My Protfolio</a>
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#service">Services</a></li>
-                    <li><a href="#profile">Protfolio</a></li>
-                    <li><a href="#feedback">Testimonial</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eman Sherif - Portfolio</title>
+    <link rel="stylesheet" href="CSS/skin/color-1.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/skin/color-1.css"
+      class="alternate-style"
+      title="color-1"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/skin/color-2.css"
+      class="alternate-style"
+      title="color-2"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/skin/color-3.css"
+      class="alternate-style"
+      title="color-3"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/skin/color-4.css"
+      class="alternate-style"
+      title="color-4"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/skin/color-5.css"
+      class="alternate-style"
+      title="color-5"
+      disabled
+    />
+    <link rel="stylesheet" href="CSS/style-switcher.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="aside">
+        <div class="logo">
+          <a href="#"><span>Eman</span></a>
         </div>
-            <div class="content">
-                <h2>Hello i'm</h2>
-                <h1>EMAN SHERIF</h1>
-                <span>Front-end Developer</span>
-            </div>
-    </header>
-    <main>
-        <section id="about" class="section1">
-            <div class="section_content">
-                <div class="myPhoto">
-                    <img src="images/p1.jpg" alt="myPhoto">
-                </div>
-                <div class="icons_content" >
-                    <div class="i_c_s">
-                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                    <a href="#"><i class="fa-brands fa-google"></i></a>
-                    <a href="#"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-            </div>
-                <div class="info">
-                <h2 class="st">Hello,</h2>
-                <p class="st_yle">
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
-                    <br>incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis 
-                    <br>nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                    <br> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat 
-                    <br>nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-                    <br> officia deserunt mollit anim id est laborum.
+        <div class="nav-toggler">
+          <span></span>
+        </div>
+        <ul class="nav">
+          <li>
+            <a href="#home" class="active"><i class="fa fa-home"></i>Home</a>
+          </li>
+          <li>
+            <a href="#about"><i class="fa fa-user"></i>About</a>
+          </li>
+          <li>
+            <a href="#services"><i class="fa fa-list"></i>Services</a>
+          </li>
+          <li>
+            <a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a>
+          </li>
+          <li>
+            <a href="#contact"><i class="fa fa-comments"></i>Contact</a>
+          </li>
+        </ul>
+      </div>
+      <div class="main-content">
+        <section class="home active section" id="home">
+          <div class="container">
+            <div class="row">
+              <div class="home-info">
+                <h3 class="hello">
+                  Hello, my name is <span class="name">Eman Sherif</span>
+                </h3>
+                <h3 class="my-profession">
+                  I'm a <span class="typing"></span>
+                </h3>
+                <p>
+                  Front-end developer specialized in React, experienced in
+                  creating responsive, user-focused, and modern web interfaces.
+                  Passionate about problem solving and delivering high-quality
+                  applications.
                 </p>
-                <ul>
-                    <li>Name:<span> Eman Sherif</span></li>
-                    <li>Job Title:<span> Front-end Developer</span></li>
-                    <li>Age:<span> 20 Year</span></li>
-                    <li>Location: <span> Egypt</span></li>
-                    <li>Freelance: <span> Available</span></li>
-                    <li>E-mail:<a href="#"> engeman255@gmail.com</a></li>
-                </ul>
-                <button><a href="btn">Download CV </a><i class="fa-solid fa-download"></i></button>
-                <button><a href="btn">Hire Me</a><i class="fa-solid fa-paper-plane"></i><i class="bi bi-send-fill"></i> </button>
+                <a href="#contact" class="btn hire-me">Hire Me</a>
+              </div>
+              <div class="home-img padd-15">
+                <img src="image/eman.jpg" alt="Eman Sherif" />
+              </div>
             </div>
+          </div>
         </section>
-        <section id="service" class="cards">
-            <h2 class="title">Our Services<span></span></h2>
-              <div class="cont_ent">
-                 <div class="card">
-                    <div class="icons"><i class="fa-solid fa-pen-ruler"></i></div>
-                    <h3>UI/UX DESIGN</h3>
-                    <p>Lorem ipsum dolor sit amet,<br> consectetur adipisicing elit. Ratione <br>adipisci mollitia quis necstatibus.</p>
-                 </div>
-                 <div class="card">
-                    <div class="icons"><i class="fa-solid fa-code"></i></div>
-                    <h3 >APP DEVELOPMENT</h3>
-                    <p>Lorem ipsum dolor sit amet,<br> consectetur adipisicing elit. Ratione <br>adipisci mollitia quis necstatibus.</p>
-                 </div>
-                 <div class="card">
-                    <div class="icons"><i class="fa-solid fa-chart-line"></i></div>
-                    <h3>PRODUCT DESIGN</h3>
-                    <p>Lorem ipsum dolor sit amet,<br> consectetur adipisicing elit. Ratione <br>adipisci mollitia quis necstatibus.</p>
-                 </div>
-                 <div class="card">                   
-                    <div class="icons"><i class="fa-solid fa-gears"></i></div>
-                    <h3>UI/UX DESIGN</h3>
-                    <p>Lorem ipsum dolor sit amet,<br> consectetur adipisicing elit. Ratione <br>adipisci mollitia quis necstatibus.</p>
-                 </div>
-        </section>
-        <section id="profile">
-            <h2 class="title">Our Portfolio<span></span></h2>
-            <nav>
-                <ul>
-                    <li><a href="#all">ALL</a></li>
-                    <li><a href="#graphic">GRAPHIC</a></li>
-                    <li><a href="#web">WEB DESIGN</a></li>
-                    <li><a href="#brand">BRANDING</a></li>
-                </ul>
-            </nav>
-            <div class="p3">
-               <div id="all web "><img src="images/1.jpg" alt="clock"></div>
-               <div id="all graphic"><img src="images/2.jpg" alt="hand watch"></div>
-               <div id="all graphic"><img src="images/3.jpg" alt="ticket"></div>
-               <div id="all graphic web"><img src="images/4.jpg" alt="shoes"></div>
-               <div id="all graphic web brand"><img src="images/5.jpg" alt="card"></div>
-               <div id="all graphic brand"><img src="images/6.jpg" alt="watch"></div>
+        <section class="about section" id="about">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>About Me</h2>
+              </div>
             </div>
-        </section>
-        <section>
-            <div class="">
-                <div class="num">
-                <div class="sub_num">
-                    <div class="iC"><i class="fa-solid fa-users"></i></div>
-                    <h3>200</h3>
-                    <span>Team members</span>
-                </div>
-                <div class="sub_num">
-                    <div class="iC"><i class="fa-regular fa-copy"></i></div>
-                    <h3>345</h3>
-                    <span>Complete Projects</span>
-                </div>
-                <div class="sub_num">
-                    <div class="iC"><i class="fa-solid fa-cloud-arrow-down"></i></div>
-                    <h3>1800</h3>
-                    <span>Files Downloaded</span>
-                </div>
-                <div class="sub_num">
-                    <div class="iC"><i class="fa-solid fa-mug-saucer"></i></div>
-                    <h3>1200</h3>
-                    <span>Lines Of Code</span>
-                </div>
-            </div>
-        </section>
-        <section  id="feedback">
-            <h2 class="title">Client's Feedback<span></span></h2> 
-           <div class="lamam">
-             <div class="ipo">
-               <img src="images/feedback.jpg" alt="photo">
-            </div>
-            <div class="con">
-                <h3>Alex andra</h3>
-                <i class="fa-solid fa-location-dot"></i><span>United</span>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    <br> Soluta, esse. Accusamus eaque repellat labore rem illum 
-                    <br>blanditiis tempora? Sunt officia earum odit minus sint.
-                    <br> Ab necessitatibus fugit modi corrupti non.</p>
-                  <div class="io">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star-half-stroke"></i>
+            <div class="row">
+              <div class="about-content padd-15">
+                <div class="row">
+                  <div class="about-text padd-15">
+                    <h3>
+                      I'm Eman Sherif and <span></span>
+                    </h3>
+                    <p>
+                      Skilled in transforming designs into efficient
+                      applications and optimizing performance. I am eager to
+                      contribute to impactful projects while growing
+                      professionally. I possess strong technical skills in HTML,
+                      CSS, JavaScript, and React, alongside soft skills like
+                      teamwork, emotional intelligence, and communication.
+                    </p>
                   </div>
+                </div>
+                <div class="row">
+                  <div class="personal-info padd-15">
+                    <div class="row">
+                      <div class="info-item padd-15">
+                        <p>Degree : <span>CS (Bachelor)</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Phone : <span>+20 106 292 8586</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>City : <span>Tanta, Egypt</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Freelance : <span>Available</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Email : <span>engeman255@gmail.com</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>
+                          LinkedIn :
+                          <span>https://www.linkedin.com/in/eman-sherif-frontend</span>
+                        </p>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="buttons padd-15">
+                        <a href="Eman-Sherif-CV.pdf" download class="btn"
+                          >Download CV</a
+                        >
+                        <a href="#contact" class="btn hire-me">Hire Me</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="row"
+                  style="
+                    margin-top: 50px;
+                    display: flex;
+                    justify-content: center;
+                  "
+                >
+                  <div class="skill-orbit padd-15">
+                    <div class="orbit-wrapper">
+                      <div class="center-icon">
+                        <i class="fa-brands fa-react"></i>
+                        <span>React</span>
+                      </div>
+                      <div class="orbit-spinner">
+                        <div class="satellite" style="--i: 0; --total: 5">
+                          <img src="image/next.png" alt="Next" /><span
+                            >Next.js</span
+                          >
+                        </div>
+                        <div class="satellite" style="--i: 1; --total: 5">
+                          <img src="image/Tail.png" alt="Tailwind" /><span
+                            >Tailwind</span
+                          >
+                        </div>
+                        <div class="satellite" style="--i: 2; --total: 5">
+                          <img src="image/ts.png" alt="TS" /><span>TS</span>
+                        </div>
+                        <div class="satellite" style="--i: 3; --total: 5">
+                          <img src="image/js.png" alt="JS" /><span>JS</span>
+                        </div>
+                        <div class="satellite" style="--i: 4; --total: 5">
+                          <img src="image/boots.jpeg" alt="BS" /><span
+                            >Bootstrap</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="education padd-15">
+                    <h3 class="title">Education & Courses</h3>
+                    <div class="row">
+                      <div class="timeline-box padd-15">
+                        <div class="timeline shadow-dark">
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i> 2023 - 2027
+                            </h3>
+                            <h4 class="timeline-title">
+                              Bachelor of Computer Science
+                            </h4>
+                            <p class="timeline-text">
+                              Tanta University - Faculty of Computers and
+                              Information.
+                            </p>
+                          </div>
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i> Mar 2025 - Aug 2025
+                            </h3>
+                            <h4 class="timeline-title">
+                              Fundamentals of Programming (C++)
+                            </h4>
+                            <p class="timeline-text">Route Academy, Dokki.</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="excperience padd-15">
+                    <h3 class="title">Experience</h3>
+                    <div class="row">
+                      <div class="timeline-box padd-15">
+                        <div class="timeline shadow-dark">
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i> Jul 2025 - Dec 2025
+                            </h3>
+                            <h4 class="timeline-title">
+                              React Frontend Developer Intern
+                            </h4>
+                            <p class="timeline-text" style="font-weight: bold">
+                              ITC Tanta | Digital Egypt Pioneers Initiative
+                              (DEPI)
+                            </p>
+                            <ul
+                              class="timeline-text"
+                              style="
+                                list-style: disc;
+                                margin-left: 15px;
+                                margin-top: 10px;
+                              "
+                            >
+                              <li>
+                                Developed responsive and user-friendly web
+                                interfaces using React.
+                              </li>
+                              <li>
+                                Translated UI/UX designs into functional
+                                components.
+                              </li>
+                              <li>
+                                Enhanced website performance and optimized
+                                loading speed by 20%.
+                              </li>
+                              <li>
+                                Collaborated with a cross-functional team of 5
+                                members.
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-        </div>
+          </div>
         </section>
-        <section id="blog">
-            <h2 class="title">Our Blog<span></span></h2>
-            <div class="p_con">
-                <div class="project">
-                    <div class="pimg">
-                        <a href=""><img src="images/12.jpg" alt="p1"></a>
-                    </div>
-                    <div class="pcontent">
-                        <span>23 November, 2015</span>
-                        <a href="#"><strong><h3>web design Blog Post</h3></strong></a>
-                        <p>Lorem ipsum dolor sit amet, consectetur
-                            <br> adipisicing elit. Consequuntur ea, quis
-                            <br> magnam deserunt eius incidunt repellat 
-                            <br>molestiae.</p>
-                        <a href="">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                    <div class="project plus">
-                            <div class="pimg">
-                                <iframe src="https://www.youtube.com/embed/uVju5--RqtY?feature=oembed" frameborder="" ></iframe>
-                            </div>
-                        <div class="pcontent">
-                            <span>20 April, 2018</span>
-                            <a href="#"><strong><h3>development Blog Post</h3></strong></a>
-                            <p>Lorem ipsum dolor sit amet, consectetur
-                                <br> adipisicing elit. Consequuntur ea, quis
-                                <br> magnam deserunt eius incidunt repellat 
-                                <br>molestiae.</p>
-                            <a href="https://youtu.be/uVju5--RqtY?si=XBGqkHDCtGfnTdzn">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                    <div class="project">
-                        <div class="pimg">
-                            <a href=""><img src="images/32.jpg" alt="p1"></a>
-                        </div>
-                        <div class="pcontent">
-                            <span>17 May, 2017</span>
-                             <a href="#"><strong><h3>Full Width Blog Post</h3></strong></a>
-                            <p>Lorem ipsum dolor sit amet, consectetur
-                                <br> adipisicing elit. Consequuntur ea, quis
-                                <br> magnam deserunt eius incidunt repellat 
-                                <br>molestiae.</p>
-                            <a href="">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
-                        </div>
-                </div>
+        <section class="service section" id="services">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>Services</h2>
+              </div>
             </div>
-        </section>
-        <section id="contact">
-            <h2 class="title">Contact Us<span></span></h2>
-            <form action="">
-                <div class="contact_detais">
-                    <div class="style">
-                        <input type="text" value="" placeholder="Name" required>
-                        <input type="email" value="" placeholder="E-mail" required>
-                    </div>
-                    <div class="style a"><input type="text"value="" placeholder="Subject" required></div>
-                    <div class="style a"><textarea name="Message" cols="400" rows="8" placeholder="Message for me" required></textarea></div>
-                    <button type="submit">SEND MESSAGE</button>
+            <div class="row">
+              <div class="service-item padd-15">
+                <div class="service-item-inner">
+                  <div class="icon">
+                    <i class="fa fa-code"></i>
+                  </div>
+                  <h4>Web Development</h4>
+                  <p>
+                    Building fast, responsive, and modern websites using HTML,
+                    CSS, and JavaScript.
+                  </p>
                 </div>
-            </form>
+              </div>
+              <div class="service-item padd-15">
+                <div class="service-item-inner">
+                  <div class="icon">
+                    <i class="fa fa-laptop-code"></i>
+                  </div>
+                  <h4>Frontend Architecture</h4>
+                  <p>
+                    Creating intuitive user interfaces with React, ensuring
+                    seamless user experiences.
+                  </p>
+                </div>
+              </div>
+              <div class="service-item padd-15">
+                <div class="service-item-inner">
+                  <div class="icon">
+                    <i class="fa fa-mobile-alt"></i>
+                  </div>
+                  <h4>Responsive Design</h4>
+                  <p>
+                    Translating UI/UX designs into functional, mobile-friendly
+                    interfaces using Bootstrap.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </section>
-    </main>
-    <footer>
-        <div class="fl">
-            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="#"><i class="fa-brands fa-twitter"></i></a>
-            <a href="#"><i class="fa-brands fa-google"></i></a>
-            <a href="#"><i class="fa-brands fa-github"></i></a>
-        </div>
-        <div class="footer-content">
-            <p>Copy Right 2018 © By <a href="#">Theme-fair</a> All Rights Reserved</p>
-        </div>
-    </footer>
-    
-</body>
+        <section class="portfolio section" id="portfolio">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>Portfolio</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="portfolio-heading padd-15">
+                <h2>My Projects :</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark">
+                  <div class="portfolio-img">
+                    <img src="image/img1.png" alt="Bakery Website" />
+                  </div>
+                </div>
+              </div>
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark">
+                  <div class="portfolio-img">
+                    <img src="image/img2.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark">
+                  <div class="portfolio-img">
+                    <img src="image/img3.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="contact section" id="contact">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>Contact Me</h2>
+              </div>
+            </div>
+            <h3 class="contact-title padd-15">Have any Question ?</h3>
+            <h4 class="contact-sub-title padd-15">I'm at your Service</h4>
+            <div class="row">
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-phone"></i></div>
+                <h4>Call</h4>
+                <p><a href="tel:+201062928586">+20 106 292 8586</a></p>
+              </div>
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-map-marker-alt"></i></div>
+                <h4>Location</h4>
+                <p>Tanta, Egypt</p>
+              </div>
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-envelope"></i></div>
+                <h4>Email</h4>
+                <p>
+                  <a href="mailto:engeman255@gmail.com">engeman255@gmail.com</a>
+                </p>
+              </div>
+              <div class="contact-info-item padd-15">
+                <div class="icon">
+                  <i class="fab fa-linkedin"></i>
+                </div>
+                <h4>LinkedIn</h4>
+                <p>
+                  <a
+                    href="https://www.linkedin.com/in/eman-sherif-frontend"
+                    target="_blank"
+                  >
+                    https://www.linkedin.com/in/eman-sherif-frontend
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <h3 class="contact-title padd-15">Send Me an Email</h3>
+            <div class="row">
+              <div class="contact-form padd-15">
+                <div class="row">
+                  <div class="form-item col-6 padd-15">
+                    <div class="form-group">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="name"
+                      />
+                    </div>
+                  </div>
+                  <div class="form-item col-6 padd-15">
+                    <div class="form-group">
+                      <input
+                        type="email"
+                        class="form-control"
+                        placeholder="email"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="form-item col-12 padd-15">
+                    <div class="form-group">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Subject"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="form-item col-12 padd-15">
+                    <div class="form-group">
+                      <textarea
+                        class="form-control"
+                        placeholder="Message"
+                      ></textarea>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="form-item col-12 padd-15">
+                    <button type="submit" class="btn">Send Message</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="style-switcher">
+      <div class="style-switcher-toggler s-icon">
+        <i class="fa-solid fa-cog fa-spin"></i>
+      </div>
+      <div class="day-night s-icon">
+        <i class="fas fa-moon"></i>
+      </div>
+      <h4>Theme Colors</h4>
+      <div class="colors">
+        <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+        <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+        <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+        <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+        <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+      </div>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"
+      integrity="sha512-+2pW8xXU/rNr7VS+H62aqapfRpqFwnSQh9ap6THjsm41AxgA0MhFRtfrABS+Lx2KHJn82UOrnBKhjZOXpom2LQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="js/style-switcher.js"></script>
+    <script src="js/script.js"></script>
+  </body>
 </html>
